@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Update Employee</title>
+  <style>
+    body {
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #198754, #157347);
+      margin: 0;
+      padding: 40px 20px;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    form {
+      background: #ffffff;
+      border-radius: 15px;
+      padding: 25px 30px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    h4 {
+      text-align: center;
+      color: #198754;
+      font-size: 20px;
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    table {
+      width: 100%;
+    }
+
+    td {
+      padding: 10px 5px;
+      color: #333333;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #cccccc;
+      font-size: 14px;
+      transition: border-color 0.3s;
+    }
+
+    input[type="text"]:focus {
+      border-color: #198754;
+      outline: none;
+    }
+
+    input[type="submit"] {
+      background-color: #198754;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: 600;
+      width: 100%;
+      margin-top: 15px;
+      transition: background 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #157347;
+    }
+
+    @media (max-width: 600px) {
+      form {
+        padding: 20px;
+      }
+      td {
+        display: block;
+        padding: 8px 0;
+      }
+      table {
+        border-spacing: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form action="/edits" method="post">
+    <h4>Update Employee Details</h4>
+    <table>
+      <tr>
+        <td>Enter the ID</td>
+        <td><input type="text" th:value="${e.id}" name="id" placeholder="Enter the update id"></td>
+      </tr>
+      <tr>
+        <td>Enter the Age</td>
+        <td><input type="text" th:value="${e.age}" name="age" placeholder="Enter the update age"></td>
+      </tr>
+      <tr>
+        <td>Enter the Salary</td>
+        <td><input type="text" th:value="${e.salery}" name="salery" placeholder="Enter the update salary"></td>
+      </tr>
+      <tr>
+        <td>Enter the Name</td>
+        <td><input type="text" th:value="${e.name}" name="name" placeholder="Enter the update name"></td>
+      </tr>
+      <tr>
+        <td>Enter the Date</td>
+        <td><input type="text" th:value="${e.date}" name="date" placeholder="Enter the update date"></td>
+      </tr>
+    </table>
+    <input type="submit" value="Update Employee">
+  </form>
+</body>
+</html>

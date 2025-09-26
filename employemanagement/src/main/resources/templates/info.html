@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    /* Background with gradient image */
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #198754, #157347);
+      background-attachment: fixed;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    /* Navbar */
+    nav {
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    nav .navbar-brand {
+      font-weight: 700;
+      font-size: 1.3rem;
+    }
+
+    nav a.nav-link {
+      color: #ffffff !important;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a.nav-link:hover {
+      color: #ffd700 !important;
+    }
+
+    /* Main Section */
+    .main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    form {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 650px;
+    }
+
+    h4 {
+      text-align: center;
+      color: white;
+      margin-bottom: 20px;
+    }
+
+    table {
+      width: 100%;
+      color: white;
+    }
+
+    td {
+      padding: 10px;
+      vertical-align: middle;
+    }
+
+    input[type="text"],
+    input[type="email"] {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    input[type="submit"],
+    .btn-custom {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      background-color: #198754;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    input[type="submit"]:hover,
+    .btn-custom:hover {
+      background-color: #157347;
+    }
+
+    /* Footer */
+    footer {
+      background: rgba(0, 0, 0, 0.85);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Employee Portal</a>
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="log">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="iphone">Employees</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Section -->
+  <div class="main">
+    <form action="oneplus">
+      <h4>EMPLOYEE DETAILS FORM</h4>
+      <table>
+        <tr>
+          <td>Employee ID</td>
+          <td>:</td>
+          <td><input type="text" name="id" placeholder="Enter employee id"></td>
+        </tr>
+        <tr>
+          <td>Employee Age</td>
+          <td>:</td>
+          <td><input type="text" name="age" placeholder="Enter employee age"></td>
+        </tr>
+        <tr>
+          <td>Employee Salary</td>
+          <td>:</td>
+          <td><input type="text" name="salary" placeholder="Enter employee salary"></td>
+        </tr>
+        <tr>
+          <td>Employee Name</td>
+          <td>:</td>
+          <td><input type="text" name="name" placeholder="Enter employee name"></td>
+        </tr>
+        <tr>
+          <td>Employee DOB</td>
+          <td>:</td>
+          <td><input type="text" name="date" placeholder="Enter employee DOB"></td>
+        </tr>
+        <tr>
+          <td>Email</td>
+          <td>:</td>
+          <td><input type="email" name="email" placeholder="Enter employee email"></td>
+        </tr>
+      </table>
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+
+  <!-- Show Details Button -->
+  <div class="text-center mb-4">
+    <a href="iphone"><button class="btn-custom">Show Employee Details</button></a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>📍 Address: 123 Business Street, Coimbatore, India</p>
+    <p>📞 Contact: +91 9626486243 | ✉️ support@company.com</p>
+    <p>&copy; 2025 Employee Portal. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
